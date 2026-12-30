@@ -1,0 +1,29 @@
+/* 看板增强样式：浅色主题，与现有界面一致 */
+.board-filters label{font-size:14px;color:#4b6278}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0 6px}
+.kpi{position:relative;padding:15px 16px;border:1px solid #e0e8f0;border-radius:10px;background:#f8fafc;min-height:94px}
+.kpi span{display:block;font-size:13px;color:#5f7488;margin-bottom:6px}
+.kpi strong{display:block;font-size:27px;line-height:1.2;color:#1c4f7c}
+.kpi small{display:block;font-size:12px;color:#8798a7;margin-top:5px}
+.kpi.ok{border-left:4px solid #5b9bd5}.kpi.warn{border-left:4px solid #ed9d3b}.kpi.danger{border-left:4px solid #d4636c}.kpi.done{border-left:4px solid #1c639e}
+.progress-list{display:flex;flex-direction:column;gap:10px;margin:8px 0 4px}
+.progress-row{display:grid;grid-template-columns:80px 1fr 62px 44px;align-items:center;gap:10px;font-size:13px;color:#4b6278}
+.progress-label{white-space:nowrap}
+.progress-track,.cat-track{height:11px;border-radius:6px;background:#e8eef4;overflow:hidden}
+.progress-track i,.cat-track i{display:block;height:100%;border-radius:6px;background:#3c89ce;transition:width .25s}
+.progress-row b{font-size:13px;color:#28445c;text-align:right;font-variant-numeric:tabular-nums}
+.progress-row em{font-style:normal;text-align:right;color:#7a8d9d}
+.overview-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:8px 0}
+.overview-card{border:1px solid #dfe8f1;border-radius:10px;background:#fff;padding:14px 15px;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.overview-card:hover{border-color:#8fb9df;box-shadow:0 3px 12px #1c639e18}
+.overview-card span{display:block;font-size:13px;color:#5c7187;margin-bottom:8px}
+.overview-card strong{display:block;font-size:22px;color:#183f63;font-variant-numeric:tabular-nums}
+.overview-card small{display:block;margin-top:7px;color:#96a5b4;font-size:12px}
+.overview-card.muted-card{opacity:.45}
+.cat-block{border:1px solid #e2eaf2;border-radius:10px;padding:14px 16px;margin-bottom:12px;background:#fbfcfe}
+.cat-block h3{font-size:15px;margin:0 0 12px;color:#24435e}
+.cat-block h3 small{font-weight:400;color:#8a9bab;font-size:12px;margin-left:6px}
+.cat-row{display:grid;grid-template-columns:minmax(140px,220px) 1fr 120px;align-items:center;gap:12px;margin:7px 0;font-size:13px;color:#435c73}
+.cat-row b{text-align:right;font-variant-numeric:tabular-nums;color:#234763;font-size:13px}
+.assign-banner{margin:0 0 16px;padding:10px 13px;border-radius:8px;background:#fff6e6;border:1px solid #f0d9a8;color:#8a5a13;font-size:13px}
+.badge.status-assigned{background:#fff2df;color:#9a5b16}

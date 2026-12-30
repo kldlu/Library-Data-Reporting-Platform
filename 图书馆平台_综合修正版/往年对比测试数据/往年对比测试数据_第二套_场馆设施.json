@@ -1,0 +1,950 @@
+{
+  "forms": [
+    {
+      "id": "fcwyomh4",
+      "name": "年度场馆与设施数据",
+      "year": "2025",
+      "metrics": [
+        {
+          "id": "m9t44pj0",
+          "name": "阅览座位数",
+          "type": "sum",
+          "parent": "",
+          "note": "单位：个；年度末座位数",
+          "metricKey": "k_seat_total"
+        },
+        {
+          "id": "mtsgx8ik",
+          "name": "鼓楼馆阅览座位数",
+          "type": "normal",
+          "parent": "m9t44pj0",
+          "note": "单位：个",
+          "metricKey": "k_seat_gulou"
+        },
+        {
+          "id": "m28d69ep",
+          "name": "仙林馆阅览座位数",
+          "type": "normal",
+          "parent": "m9t44pj0",
+          "note": "单位：个",
+          "metricKey": "k_seat_xianlin"
+        },
+        {
+          "id": "m3gvy4ay",
+          "name": "鼓楼馆研讨间数",
+          "type": "normal",
+          "parent": "",
+          "note": "单位：间",
+          "metricKey": "k_room_gulou"
+        },
+        {
+          "id": "myu1r0uz",
+          "name": "旧版服务台数量",
+          "type": "normal",
+          "parent": "",
+          "note": "单位：个；2026 已停用",
+          "metricKey": "k_old_desk"
+        }
+      ],
+      "customFields": [],
+      "stage": "复审完成"
+    },
+    {
+      "id": "ft5rrr25",
+      "name": "年度场馆与设施数据",
+      "year": "2026",
+      "metrics": [
+        {
+          "id": "muzer2by",
+          "name": "阅览座位数",
+          "type": "sum",
+          "parent": "",
+          "note": "单位：个；年度末座位数",
+          "metricKey": "k_seat_total"
+        },
+        {
+          "id": "mz91e4j7",
+          "name": "鼓楼馆阅览座位数",
+          "type": "normal",
+          "parent": "muzer2by",
+          "note": "单位：个",
+          "metricKey": "k_seat_gulou"
+        },
+        {
+          "id": "mtghjlr2",
+          "name": "仙林馆阅览席位",
+          "type": "normal",
+          "parent": "muzer2by",
+          "note": "单位：个",
+          "metricKey": "k_seat_xianlin"
+        },
+        {
+          "id": "m3eabs65",
+          "name": "鼓楼馆研讨空间数",
+          "type": "normal",
+          "parent": "",
+          "note": "单位：间",
+          "metricKey": "k_room_gulou"
+        },
+        {
+          "id": "mcjrfu6x",
+          "name": "新增独立研习间数",
+          "type": "normal",
+          "parent": "",
+          "note": "单位：间；2026 新增指标",
+          "metricKey": "k_study_new"
+        }
+      ],
+      "customFields": [],
+      "stage": "复审完成"
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl_20261210",
+      "name": "场馆设施对比模板",
+      "metrics": [
+        {
+          "id": "tpl_k_seat_total",
+          "name": "阅览座位数",
+          "type": "sum",
+          "parent": "",
+          "note": "单位：个；年度末座位数",
+          "metricKey": "k_seat_total"
+        },
+        {
+          "id": "tpl_k_seat_gulou",
+          "name": "鼓楼馆阅览座位数",
+          "type": "normal",
+          "parent": "tpl_k_seat_total",
+          "note": "单位：个",
+          "metricKey": "k_seat_gulou"
+        },
+        {
+          "id": "tpl_k_seat_xianlin",
+          "name": "仙林馆阅览座位数",
+          "type": "normal",
+          "parent": "tpl_k_seat_total",
+          "note": "单位：个",
+          "metricKey": "k_seat_xianlin"
+        },
+        {
+          "id": "tpl_k_room_gulou",
+          "name": "鼓楼馆研讨间数",
+          "type": "normal",
+          "parent": "",
+          "note": "单位：间",
+          "metricKey": "k_room_gulou"
+        },
+        {
+          "id": "tpl_k_old_desk",
+          "name": "旧版服务台数量",
+          "type": "normal",
+          "parent": "",
+          "note": "单位：个；2026 已停用",
+          "metricKey": "k_old_desk"
+        }
+      ],
+      "customFields": []
+    }
+  ],
+  "records": [
+    {
+      "id": "rrwgqj2b",
+      "form": "fcwyomh4",
+      "metric": "mtsgx8ik",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "assignee": "d_gulou",
+      "assignment": "部门",
+      "value": "820",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2025",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆阅览座位数",
+      "metricKey": "k_seat_gulou",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2025-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "鼓楼馆阅览座位数"
+        },
+        {
+          "time": "2025-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "鼓楼馆阅览座位数"
+        }
+      ]
+    },
+    {
+      "id": "rhud4d6f",
+      "form": "fcwyomh4",
+      "metric": "m28d69ep",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "assignee": "d_xianlin",
+      "assignment": "部门",
+      "value": "650",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2025",
+      "formName": "年度场馆与设施数据",
+      "metricName": "仙林馆阅览座位数",
+      "metricKey": "k_seat_xianlin",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2025-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "仙林馆阅览座位数"
+        },
+        {
+          "time": "2025-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "仙林馆阅览座位数"
+        }
+      ]
+    },
+    {
+      "id": "r3maot5n",
+      "form": "fcwyomh4",
+      "metric": "m3gvy4ay",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "assignee": "d_gulou",
+      "assignment": "部门",
+      "value": "18",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2025",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆研讨间数",
+      "metricKey": "k_room_gulou",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2025-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "鼓楼馆研讨间数"
+        },
+        {
+          "time": "2025-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "鼓楼馆研讨间数"
+        }
+      ]
+    },
+    {
+      "id": "rk5dgczy",
+      "form": "fcwyomh4",
+      "metric": "myu1r0uz",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "assignee": "d_gulou",
+      "assignment": "部门",
+      "value": "6",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2025",
+      "formName": "年度场馆与设施数据",
+      "metricName": "旧版服务台数量",
+      "metricKey": "k_old_desk",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2025-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "旧版服务台数量"
+        },
+        {
+          "time": "2025-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "旧版服务台数量"
+        }
+      ]
+    },
+    {
+      "id": "r8lq4dve",
+      "form": "ft5rrr25",
+      "metric": "mz91e4j7",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "assignee": "d_gulou",
+      "assignment": "部门",
+      "value": "860",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2026",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆阅览座位数",
+      "metricKey": "k_seat_gulou",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2026-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "鼓楼馆阅览座位数"
+        },
+        {
+          "time": "2026-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "鼓楼馆阅览座位数"
+        }
+      ]
+    },
+    {
+      "id": "rbdgcsqg",
+      "form": "ft5rrr25",
+      "metric": "mtghjlr2",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "assignee": "d_xianlin",
+      "assignment": "部门",
+      "value": "700",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2026",
+      "formName": "年度场馆与设施数据",
+      "metricName": "仙林馆阅览席位",
+      "metricKey": "k_seat_xianlin",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2026-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "仙林馆阅览席位"
+        },
+        {
+          "time": "2026-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "仙林馆阅览席位"
+        }
+      ]
+    },
+    {
+      "id": "rlctni32",
+      "form": "ft5rrr25",
+      "metric": "m3eabs65",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "assignee": "d_gulou",
+      "assignment": "部门",
+      "value": "22",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2026",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆研讨空间数",
+      "metricKey": "k_room_gulou",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2026-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "鼓楼馆研讨空间数"
+        },
+        {
+          "time": "2026-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "鼓楼馆研讨空间数"
+        }
+      ]
+    },
+    {
+      "id": "rm3sd1mt",
+      "form": "ft5rrr25",
+      "metric": "mcjrfu6x",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "assignee": "d_xianlin",
+      "assignment": "部门",
+      "value": "14",
+      "note": "",
+      "provider": "业务系统",
+      "status": "复审通过",
+      "reason": "",
+      "filler": "王老师",
+      "fillerId": "a",
+      "reviewPending": false,
+      "customValues": {},
+      "year": "2026",
+      "formName": "年度场馆与设施数据",
+      "metricName": "新增独立研习间数",
+      "metricKey": "k_study_new",
+      "versionSeeded": true,
+      "events": [
+        {
+          "time": "2026-03-01 10:00",
+          "by": "王老师",
+          "action": "填报并提交",
+          "detail": "",
+          "metricName": "新增独立研习间数"
+        },
+        {
+          "time": "2026-03-02 10:00",
+          "by": "刘主任",
+          "action": "复审通过",
+          "detail": "",
+          "metricName": "新增独立研习间数"
+        }
+      ]
+    }
+  ],
+  "log": [],
+  "people": [
+    {
+      "id": "root",
+      "name": "超级管理员",
+      "dept": "",
+      "roles": [
+        "超级管理员"
+      ]
+    },
+    {
+      "id": "a",
+      "name": "王老师",
+      "dept": "数据管理与支持中心",
+      "roles": [
+        "初审管理员",
+        "填报馆员"
+      ]
+    },
+    {
+      "id": "b",
+      "name": "刘主任",
+      "dept": "数据管理与支持中心",
+      "roles": [
+        "复审管理员",
+        "部门主任"
+      ]
+    },
+    {
+      "id": "d_gulou",
+      "name": "鼓楼馆主任",
+      "dept": "鼓楼分部",
+      "roles": [
+        "部门主任"
+      ]
+    },
+    {
+      "id": "m_gulou",
+      "name": "鼓楼馆填报员",
+      "dept": "鼓楼分部",
+      "roles": [
+        "填报馆员"
+      ]
+    },
+    {
+      "id": "d_xianlin",
+      "name": "仙林馆主任",
+      "dept": "仙林读者服务部",
+      "roles": [
+        "部门主任"
+      ]
+    },
+    {
+      "id": "m_xianlin",
+      "name": "仙林馆填报员",
+      "dept": "仙林读者服务部",
+      "roles": [
+        "填报馆员"
+      ]
+    }
+  ],
+  "departments": [
+    "鼓楼分部",
+    "仙林读者服务部",
+    "数据管理与支持中心"
+  ],
+  "units": [
+    {
+      "id": "u_gulou",
+      "name": "鼓楼分部"
+    },
+    {
+      "id": "u_xianlin",
+      "name": "仙林读者服务部"
+    },
+    {
+      "id": "u_data",
+      "name": "数据管理与支持中心"
+    }
+  ],
+  "versions": [
+    {
+      "id": "vz4103ml",
+      "task": "rrwgqj2b",
+      "form": "fcwyomh4",
+      "metric": "mtsgx8ik",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆阅览座位数",
+      "metricKey": "k_seat_gulou",
+      "year": "2025",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "填报并提交",
+      "time": "2025-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "820",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vbij5rg5",
+      "task": "rrwgqj2b",
+      "form": "fcwyomh4",
+      "metric": "mtsgx8ik",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆阅览座位数",
+      "metricKey": "k_seat_gulou",
+      "year": "2025",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "复审通过",
+      "time": "2025-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "820",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vnv9i2bp",
+      "task": "rhud4d6f",
+      "form": "fcwyomh4",
+      "metric": "m28d69ep",
+      "formName": "年度场馆与设施数据",
+      "metricName": "仙林馆阅览座位数",
+      "metricKey": "k_seat_xianlin",
+      "year": "2025",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "action": "填报并提交",
+      "time": "2025-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "650",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vjoi5hj7",
+      "task": "rhud4d6f",
+      "form": "fcwyomh4",
+      "metric": "m28d69ep",
+      "formName": "年度场馆与设施数据",
+      "metricName": "仙林馆阅览座位数",
+      "metricKey": "k_seat_xianlin",
+      "year": "2025",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "action": "复审通过",
+      "time": "2025-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "650",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vxbzsz9u",
+      "task": "r3maot5n",
+      "form": "fcwyomh4",
+      "metric": "m3gvy4ay",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆研讨间数",
+      "metricKey": "k_room_gulou",
+      "year": "2025",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "填报并提交",
+      "time": "2025-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "18",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vtbw8skg",
+      "task": "r3maot5n",
+      "form": "fcwyomh4",
+      "metric": "m3gvy4ay",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆研讨间数",
+      "metricKey": "k_room_gulou",
+      "year": "2025",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "复审通过",
+      "time": "2025-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "18",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vew56syt",
+      "task": "rk5dgczy",
+      "form": "fcwyomh4",
+      "metric": "myu1r0uz",
+      "formName": "年度场馆与设施数据",
+      "metricName": "旧版服务台数量",
+      "metricKey": "k_old_desk",
+      "year": "2025",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "填报并提交",
+      "time": "2025-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "6",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vvqemhh8",
+      "task": "rk5dgczy",
+      "form": "fcwyomh4",
+      "metric": "myu1r0uz",
+      "formName": "年度场馆与设施数据",
+      "metricName": "旧版服务台数量",
+      "metricKey": "k_old_desk",
+      "year": "2025",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "复审通过",
+      "time": "2025-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "6",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vjqhup2t",
+      "task": "r8lq4dve",
+      "form": "ft5rrr25",
+      "metric": "mz91e4j7",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆阅览座位数",
+      "metricKey": "k_seat_gulou",
+      "year": "2026",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "填报并提交",
+      "time": "2026-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "860",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vl3awaiw",
+      "task": "r8lq4dve",
+      "form": "ft5rrr25",
+      "metric": "mz91e4j7",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆阅览座位数",
+      "metricKey": "k_seat_gulou",
+      "year": "2026",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "复审通过",
+      "time": "2026-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "860",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "v59t9yzf",
+      "task": "rbdgcsqg",
+      "form": "ft5rrr25",
+      "metric": "mtghjlr2",
+      "formName": "年度场馆与设施数据",
+      "metricName": "仙林馆阅览席位",
+      "metricKey": "k_seat_xianlin",
+      "year": "2026",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "action": "填报并提交",
+      "time": "2026-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "700",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "v61eyg9e",
+      "task": "rbdgcsqg",
+      "form": "ft5rrr25",
+      "metric": "mtghjlr2",
+      "formName": "年度场馆与设施数据",
+      "metricName": "仙林馆阅览席位",
+      "metricKey": "k_seat_xianlin",
+      "year": "2026",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "action": "复审通过",
+      "time": "2026-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "700",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vaeob4l8",
+      "task": "rlctni32",
+      "form": "ft5rrr25",
+      "metric": "m3eabs65",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆研讨空间数",
+      "metricKey": "k_room_gulou",
+      "year": "2026",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "填报并提交",
+      "time": "2026-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "22",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vsvr6ng9",
+      "task": "rlctni32",
+      "form": "ft5rrr25",
+      "metric": "m3eabs65",
+      "formName": "年度场馆与设施数据",
+      "metricName": "鼓楼馆研讨空间数",
+      "metricKey": "k_room_gulou",
+      "year": "2026",
+      "dept": "鼓楼分部",
+      "departmentId": "u_gulou",
+      "action": "复审通过",
+      "time": "2026-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "22",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vtagn3ic",
+      "task": "rm3sd1mt",
+      "form": "ft5rrr25",
+      "metric": "mcjrfu6x",
+      "formName": "年度场馆与设施数据",
+      "metricName": "新增独立研习间数",
+      "metricKey": "k_study_new",
+      "year": "2026",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "action": "填报并提交",
+      "time": "2026-03-01 10:00",
+      "actor": "a",
+      "by": "王老师",
+      "role": "填报馆员",
+      "own": true,
+      "status": "待初审",
+      "value": "14",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    },
+    {
+      "id": "vvhv50qv",
+      "task": "rm3sd1mt",
+      "form": "ft5rrr25",
+      "metric": "mcjrfu6x",
+      "formName": "年度场馆与设施数据",
+      "metricName": "新增独立研习间数",
+      "metricKey": "k_study_new",
+      "year": "2026",
+      "dept": "仙林读者服务部",
+      "departmentId": "u_xianlin",
+      "action": "复审通过",
+      "time": "2026-03-02 10:00",
+      "actor": "b",
+      "by": "刘主任",
+      "role": "复审管理员",
+      "own": false,
+      "status": "复审通过",
+      "value": "14",
+      "note": "",
+      "provider": "业务系统",
+      "filler": "王老师",
+      "reason": "",
+      "extra": []
+    }
+  ],
+  "archivedRecords": [],
+  "reportSheets": [],
+  "reportSheetTemplates": []
+}

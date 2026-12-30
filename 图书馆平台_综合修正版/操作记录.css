@@ -1,0 +1,9 @@
+/* 操作记录：固定列对齐，正文保留完整指标名称。 */
+.operation-log-wrapper{max-width:100%;overflow-x:auto;margin-top:18px}
+.operation-log-table{width:100%;min-width:640px;table-layout:fixed;border-collapse:collapse}
+.operation-log-table th,.operation-log-table td{text-align:left;vertical-align:top;padding:12px 14px;line-height:1.6;overflow-wrap:anywhere;color:#536b80}
+.operation-log-table th{color:#25425d}
+.operation-log-table th:first-child{width:175px}
+.operation-log-table th:nth-child(2){width:285px}
+.operation-log-table td:first-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:800px){.operation-log-table{font-size:16px}.operation-log-table th:first-child{width:165px}.operation-log-table th:nth-child(2){width:215px}}
